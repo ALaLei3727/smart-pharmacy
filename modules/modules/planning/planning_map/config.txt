@@ -1,7 +1,0 @@
-image: competition.pgm
-# resolution 表示每个像素对应多少米，origin 是栅格原点在地图中的 x、y 和偏航角。
-resolution: 0.02
-origin: [-2.314235, -0.786458, 0.0]
-negate: 0
-occupied_thresh: 0.65
-free_thresh: 0.196
