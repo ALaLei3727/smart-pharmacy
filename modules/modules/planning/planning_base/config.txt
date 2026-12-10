@@ -1,0 +1,79 @@
+verified: false
+competition_laps: 3
+model: ackermann
+base_frame: base_link
+odom_frame: odom
+# R3 PLUS 的 base_link 在后轴中点。轮廓顶点以米为单位，x 向前，y 向左，包含车上安装的设备。
+footprint: '[[0.240,0.105],[0.240,-0.105],[-0.045,-0.105],[-0.045,0.105]]'
+body_center_ahead_of_axle: 0.0975
+# 雷达配准行程与编码器行程的比值，用于轮式里程计。
+wheel_odometry_scale: 1.27383
+minimum_turning_radius: 0.35
+# 全局搜索用较大的半径留出跟踪余量。半径单位为米，数值越小，允许的弯越紧。
+planning_turning_radius: 0.68
+# 实车起步转弯有滞后，接近搜索半径的弯道提前降速。
+regulated_turn_radius: 2.329
+planning_footprint_padding: 0.065
+planner_allow_reversing: true
+station_yaw_tolerance: 0.28
+# 上一项是车头朝向容差（弧度），下一项是地图平面内的位置容差（米）。
+station_xy_tolerance: 0.08
+# B 点以固定朝向停车；进站速度只用于最后一个行驶段。
+b_station_yaw_deg: 155
+b_station_approach_speed: 0.085
+tracking_controller: rpp
+tracking_min_lookahead: 0.36
+tracking_max_lookahead: 0.52
+tracking_lookahead_time: 2.0
+# 前进出弯时根据里程计地速提前回正，倒车段和直线段使用普通前视距离。
+release_max_lookahead: 0.56
+release_lookahead_time: 2.55
+steering_release_horizon: 1.3
+qr1_to_c_entry_yaw: 0.7
+c_approach_distance: 0.45
+c_goal_offset:
+- -0.022
+- -0.048
+safe_stop_arrival_tolerance: 0.12
+max_turn_speed: 0.45
+max_lateral_acceleration: 0.6
+curvature_slew_rate: 16.0
+use_gyro_heading: true
+gyro_sign: 1.0
+rear_track: 0.1682
+min_inner_wheel_speed: 0.035
+# 控制指令上限。按当前标定比例换算，仿真车体直线峰值约为 0.45 m/s。
+max_speed: 0.3533
+max_reverse_speed: 0.15
+max_angular_speed: 1.04
+wheelbase: 0.1433
+# 转向角使用弧度。倒车转向符号用于适配 C30D 的指令方向。
+max_steering_angle: 0.401425728
+reverse_steering_sign: -1.0
+steering_gain: 1.0
+curvature_feedback_gain: 0.6
+steering_response_left: 0.87
+steering_response_right: 2.44
+steering_deadband: 0.058
+steering_gain_at_max_speed: 1.0
+steering_gain_speed_reference: 0.45
+linear_acceleration: 0.45
+linear_deceleration: 0.9
+angular_acceleration: 3.0
+angular_deceleration: 6.0
+approach_velocity_scaling_dist: 1.55
+min_approach_linear_velocity: 0.1
+linear_response_delay: 0.275
+linear_response_time_constant: 0.275
+angular_response_delay: 0.2
+angular_response_time_constant: 0.15
+initial_approach_speed: 0.18
+initial_approach_response_time: 0.55
+laser_pose:
+# 相对后轴中心的 x、y、z（米）和滚转、俯仰、偏航角（弧度）。
+- 0.130
+- 0.0
+- 0.25
+- 0.0
+- 0.0
+- 0.0

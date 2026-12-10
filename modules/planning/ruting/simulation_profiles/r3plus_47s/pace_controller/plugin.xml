@@ -1,0 +1,6 @@
+<library path="pharmacy_pace_controller">
+  <class name="pharmacy/AckermannTransit" type="pharmacy::AckermannTransit" base_class_type="nav2_core::Controller"/>
+  <class name="pharmacy/Pace" type="pharmacy::Pace" base_class_type="nav2_core::Controller">
+    <description>Track a dynamically planned Ackermann profile using localization feedback.</description>
+  </class>
+</library>

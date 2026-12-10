@@ -1,0 +1,10 @@
+image_topic: /camera/image_raw
+camera_device: /dev/v4l/by-id/usb-HJ_USB_2.0_Camera_HJ_USB_2.0_Camera_SN0001-video-index0
+image_size: [1280, 720]
+# 采集链路使用 pixel_format，发布给识别节点的 ROS 图像使用 output_encoding。
+pixel_format: YUYV
+output_encoding: rgb8
+camera_frame_id: camera
+cooldown: 1.0
+max_hz: 3.0
+diagnostic_mode: false

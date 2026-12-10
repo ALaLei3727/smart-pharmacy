@@ -1,0 +1,52 @@
+calibrated: false
+map_file_sha256: 3f52e7387c0bea107b6afafed7c8d3a3e9627ab1afc0c6246a1d064cd34ab239
+source: Original same-map reference goals, statically adjusted for new vehicle
+reference_base_frame: legacy_body_center
+# 每个站点依次记录地图中的 x、y（米）和车头偏航角（弧度）。导出时统一换算到后轴中心。
+notes:
+- Supersedes wheel-slip affected re-recording; original is backed up
+- Static map footprint clearance checked with 0.04m body margin
+- Not yet validated by a complete physical lap
+- C shifted 0.08m toward map -X for padded rear swing clearance on departure
+recorded_points: []
+coordinates:
+  START:
+  - 0.0852860607435923
+  - -0.00589041462694051
+  - 0.0385858205356005
+  QR1:
+  - 0.6711825137611018
+  - -0.02163558681166368
+  - 0.0241923763221291
+  QR2:
+  - -0.5282391355132182
+  - 3.9465750335216514
+  - -3.127418072618151
+  A:
+  - 0.5808532925672999
+  - 2.7662549184860756
+  - 1.6649871471731028
+  B:
+  - 1.3012674880973492
+  - 3.2233169475500993
+  - 1.623325765462016
+  C:
+  - 1.4201733506433088
+  - 2.156213880267966
+  - 1.5364134779066085
+  LAB4:
+  - -1.0257229318430021
+  - 0.890029773702888
+  - -1.5482971217425003
+  LAB1:
+  - -1.7597774867060214
+  - 2.449390521274676
+  - -1.5154027231737934
+  LAB2:
+  - -1.0300295237403572
+  - 1.7870825582948229
+  - -1.1936512563969137
+  LAB3:
+  - -1.7671357009214261
+  - 1.3163623092391121
+  - -1.547260243213714
