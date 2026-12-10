@@ -39,7 +39,7 @@ GitHub 版本建议放到自己的 ROS 2 工作空间：
 ```bash
 mkdir -p ~/pharmacy_ws/src
 cd ~/pharmacy_ws/src
-git clone <你的仓库地址> smart_pharmacy
+git clone https://github.com/ALaLei3727/smart-pharmacy.git smart_pharmacy
 ```
 
 源码目录不是直接运行包，需要先组装：
