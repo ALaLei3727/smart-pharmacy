@@ -50,7 +50,7 @@ def main():
         parser.error("duration must be in (0, 30] and speed in (0, 0.45]")
     root = Path(__file__).resolve().parents[1]
     vehicle = yaml.safe_load((root / "config" / "vehicle.yaml").read_text())
-    serial_port = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5C2C058772-if00"
+    serial_port = "/dev/ttyACM0"
     output = root / "logs" / ("fixed_turn_" + time.strftime("%Y%m%d_%H%M%S"))
     output.mkdir(parents=True, exist_ok=False)
     rclpy.init()

@@ -57,7 +57,7 @@ case "$mode" in
     build|check) ;;
     prepare|lap)
         ros2 pkg prefix lslidar_driver >/dev/null
-        for device in /dev/ttyACM0 /dev/serial/by-id/usb-1a86_USB_Single_Serial_5C98184682-if00; do
+        for device in /dev/ttyACM0 /dev/ttyUSB0; do
             [[ -c "$device" && -r "$device" && -w "$device" ]] || { echo "Serial port unavailable: $device"; exit 1; }
         done
         args=(--timeout 180)

@@ -75,7 +75,7 @@ def main():
     test_vehicle_path = output / "vehicle_test.yaml"
     test_vehicle_path.write_text(yaml.safe_dump(test_vehicle, sort_keys=False))
     map_path = root / "maps/competition.yaml"
-    serial = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5C2C058772-if00"
+    serial = "/dev/ttyACM0"
     processes, logs = [], []
     rclpy.init()
     node = rclpy.create_node("r3plus_start_qr1_test")

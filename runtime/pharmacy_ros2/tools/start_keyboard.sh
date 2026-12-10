@@ -45,7 +45,7 @@ if flock -n /tmp/pharmacy_ros2_c30d.lock true; then
     echo "正在启动底盘驱动..."
     python3 -u "$HOME/pharmacy_ros2/pharmacy_ros2/c30d_driver_node.py" \
         --ros-args \
-        -p port:=/dev/serial/by-id/usb-1a86_USB_Single_Serial_5C2C058772-if00 \
+        -p port:=/dev/ttyACM0 \
         -p feedback_required:=true \
         -p max_linear_speed:=0.25 \
         -p max_angular_speed:=0.8 \

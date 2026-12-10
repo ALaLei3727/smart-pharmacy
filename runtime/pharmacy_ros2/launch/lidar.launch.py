@@ -9,7 +9,7 @@ def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument(
             "serial_port",
-            default_value="/dev/serial/by-id/usb-1a86_USB_Single_Serial_5C98184682-if00",
+            default_value="/dev/ttyUSB0",
         ),
         Node(
             package="lslidar_driver", executable="lslidar_driver_node",
